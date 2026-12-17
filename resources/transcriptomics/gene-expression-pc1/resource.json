@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "transcriptomics/gene-expression-pc1",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "Gene-expression principal component 1",
+  "description": "Published abagen PC1 of Allen Human Brain Atlas gene expression.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "e5fbac482a66222bda68dd14567373d957091cbb128495e8c69c0c425fd71d27",
+    "data/dk68.node_features.csv": "7e4b56f49585dc84730790a9ea5172a9686ed6e058c08d8ae65b28b585bbd54c",
+    "data/schaefer100-7net.node_features.csv": "e2405b89557b0669cbbee4c8e075b30761802a1364e75c272dd34214c742acd0",
+    "data/schaefer200-7net.node_features.csv": "192df610f50e959003d165e22b0af3869f7d9d57cb1173490538fc19520c95ba",
+    "data/schaefer300-7net.node_features.csv": "ae6396ac49a18a5ef4a89d0f3ae9d75ffbc288355b4b231ca245bd15381e99c6",
+    "provenance/source_annotations.csv": "20b4fe3602db00fb46a3c7b35e03fe10ed9f171dc2cec2d0a7560df391bc9b57",
+    "provenance/processing_audit.csv": "2618e4768063fd2d68ff9e626796deab72b9575d3aa066bc3de2577e054831c8",
+    "build/config.json": "e82ed7956bc4a6773b840fed6810ba088f5c78ea9e15b38785c0ee14513f1b19"
+  }
+}

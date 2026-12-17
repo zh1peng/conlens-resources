@@ -1,0 +1,2 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+sv2a_ucbj	SV2A [11C]UCB-J binding	BPnd (dimensionless)	finnema2016	finnema2016/ucbj/MNI152/1mm	bilateral	Higher values indicate greater source-map SV2A binding.

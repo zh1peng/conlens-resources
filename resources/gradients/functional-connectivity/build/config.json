@@ -1,0 +1,137 @@
+{
+  "resource_id": "gradients/functional-connectivity",
+  "resource_version": "0.1.0-draft.1",
+  "processing": "raw-parcellated",
+  "target_space": "fsaverage",
+  "target_density": "10k",
+  "parcel_statistic": "mean of finite vertices",
+  "cbig_schaefer_commit": "d1454a611f7de10a3b36665e6fbb3fb6c770d140",
+  "schaefer_annot_sha256": {
+    "schaefer100_lh": "b19c45830f473c802db40171d6af745950edccd614d58f1cf5a25d1b2aa6adce",
+    "schaefer100_rh": "49f7fa5960baca9b291557499a125eb242f3dd17001cc41e5d345d69d3f30c86",
+    "schaefer200_lh": "6c2d0e6e85841f9031f4193a9ceaca34023857c9aaf68538801d78b1ec367b5f",
+    "schaefer200_rh": "19641a1d2b3001c6159383e27aad72d5af62f6fafd0d78ef11d2af3efd143a74",
+    "schaefer300_lh": "b19954ab28d67d2327cc433899c3dda60b61453bec6fc47f125959ad25bfbaee",
+    "schaefer300_rh": "4601733fd8e2ba74af09ee6c83f716511172ba1315107fa66189be590044c6eb"
+  },
+  "software": {
+    "python": "3.12.10",
+    "neuromaps": "0.0.6",
+    "numpy": "2.4.4",
+    "nibabel": "5.4.2",
+    "enigmatoolbox": "2.0.3",
+    "connectome_workbench": "2.2.1"
+  },
+  "features": [
+    {
+      "feature_id": "fcgradient01",
+      "display_name": "FC gradient 1",
+      "source": "margulies2016",
+      "desc": "fcgradient01",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 1.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient02",
+      "display_name": "FC gradient 2",
+      "source": "margulies2016",
+      "desc": "fcgradient02",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 2.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient03",
+      "display_name": "FC gradient 3",
+      "source": "margulies2016",
+      "desc": "fcgradient03",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 3.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient04",
+      "display_name": "FC gradient 4",
+      "source": "margulies2016",
+      "desc": "fcgradient04",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 4.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient05",
+      "display_name": "FC gradient 5",
+      "source": "margulies2016",
+      "desc": "fcgradient05",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 5.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient06",
+      "display_name": "FC gradient 6",
+      "source": "margulies2016",
+      "desc": "fcgradient06",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 6.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient07",
+      "display_name": "FC gradient 7",
+      "source": "margulies2016",
+      "desc": "fcgradient07",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 7.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient08",
+      "display_name": "FC gradient 8",
+      "source": "margulies2016",
+      "desc": "fcgradient08",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 8.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient09",
+      "display_name": "FC gradient 9",
+      "source": "margulies2016",
+      "desc": "fcgradient09",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 9.",
+      "source_hemisphere_coverage": "bilateral"
+    },
+    {
+      "feature_id": "fcgradient10",
+      "display_name": "FC gradient 10",
+      "source": "margulies2016",
+      "desc": "fcgradient10",
+      "space": "fsLR",
+      "resolution": "32k",
+      "unit": "diffusion-embedding coordinate (arbitrary units)",
+      "interpretation": "Published functional-connectivity gradient component 10.",
+      "source_hemisphere_coverage": "bilateral"
+    }
+  ]
+}

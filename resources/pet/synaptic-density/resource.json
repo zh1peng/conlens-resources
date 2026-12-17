@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "pet/synaptic-density",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "PET synaptic density",
+  "description": "Source-faithful raw-parcellated SV2A PET binding map.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "3ff5e927b98541867797c656f39af99fe77d409ffa966808bff19b3b4e4482a0",
+    "data/dk68.node_features.csv": "d267a89887b5f31ab1cee9e4502634483bbaa6f861403e3f505aa0d0a1da6513",
+    "data/schaefer100-7net.node_features.csv": "7aa2dbd16bfc834fa643c83a30756bec08e4be0f8b21b443b1237939e7e8d481",
+    "data/schaefer200-7net.node_features.csv": "0b56ee91642cd8c014b75635c8532dde54965059a7621460ad3c78fff78a3847",
+    "data/schaefer300-7net.node_features.csv": "5441142d66ece41bd1de1fb30dbc9675da40cc5e614d0414d65da603f5258068",
+    "provenance/source_annotations.csv": "5d5ed8bad3f52f205805524096054c84a97f5d2e03da4d70ae32644c38e67dd2",
+    "provenance/processing_audit.csv": "bfd66492a169706382d0d23a2130c60057160c626bdf26c72c4bf1dba1e28814",
+    "build/config.json": "dce852f63d2816e35e6fc80e86aa29c52792f5180b1dc3c3905f1878d150d7fe"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "electrophysiology/hcp-meg",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "HCP S1200 MEG cortical features",
+  "description": "HCP MEG frequency-band power and intrinsic-timescale maps.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "7b21978c0b89008784eb8ab75934130faa1e519f0c37779ab15f2339b1e86bd1",
+    "data/dk68.node_features.csv": "6e06508b0f820bc4da4cfea5df599040a5b07e47b3899f3c452b6e86c74412b4",
+    "data/schaefer100-7net.node_features.csv": "87c6855df218dc451ae3ad346fbda0a43bc440e7308b35f17edd27339d07efbd",
+    "data/schaefer200-7net.node_features.csv": "f615e660a7c2f870cf6e9588d5c7d4f015a3b918197fc8df480d2afea3b44858",
+    "data/schaefer300-7net.node_features.csv": "c17b384c74da9b78b0a5f054f77cb4b3fb54b82f114bc4b4dad1564c3a333370",
+    "provenance/source_annotations.csv": "9d0b3d55a1630596dce1a199749d3f21719e0e24ebf9aab31c7d8fbba075c75a",
+    "provenance/processing_audit.csv": "8f0a7b1cb47ade32abb3098bf86805cad82e0be3e202e80e4a6187ba585f4594",
+    "build/config.json": "3c4ce9b9ae4c40bf11b7f60c80234d241cc8046cf13717ec4ab0cc0c69a9ae23"
+  }
+}

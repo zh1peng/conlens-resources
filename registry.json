@@ -1,6 +1,226 @@
 {
   "$schema": "schemas/registry.schema.json",
   "schema_version": "1.0.0",
-  "registry_version": "0.1.0",
-  "resources": []
+  "registry_version": "0.5.1",
+  "resources": [
+    {
+      "resource_id": "development/cortical-expansion",
+      "resource_version": "0.1.0-draft.2",
+      "kind": "node_features",
+      "path": "resources/development/cortical-expansion/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "development",
+        "draft",
+        "evolution",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "electrophysiology/hcp-meg",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/electrophysiology/hcp-meg/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "electrophysiology",
+        "hcp",
+        "meg",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "gradients/functional-connectivity",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/gradients/functional-connectivity/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "functional-connectivity",
+        "gradients",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "hierarchy/sensory-association-axis",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/hierarchy/sensory-association-axis/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "hierarchy",
+        "raw-parcellated",
+        "sensory-association"
+      ]
+    },
+    {
+      "resource_id": "microstructure/hcp-s1200",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/microstructure/hcp-s1200/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "hcp",
+        "microstructure",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "pet/epigenetic",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/pet/epigenetic/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "epigenetic",
+        "pet",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "pet/neuroimmune",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/pet/neuroimmune/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "neuroimmune",
+        "pet",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "pet/receptor-hansen",
+      "resource_version": "0.2.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/pet/receptor-hansen/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "hansen-style",
+        "pet",
+        "receptors",
+        "transporters"
+      ]
+    },
+    {
+      "resource_id": "pet/receptor-react",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/pet/receptor-react/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "pet",
+        "receptors",
+        "transporters"
+      ]
+    },
+    {
+      "resource_id": "pet/synaptic-density",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/pet/synaptic-density/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "pet",
+        "raw-parcellated",
+        "synaptic-density"
+      ]
+    },
+    {
+      "resource_id": "physiology/cerebral-metabolism",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/physiology/cerebral-metabolism/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "metabolism",
+        "perfusion",
+        "physiology",
+        "raw-parcellated"
+      ]
+    },
+    {
+      "resource_id": "transcriptomics/gene-expression-pc1",
+      "resource_version": "0.1.0-draft.1",
+      "kind": "node_features",
+      "path": "resources/transcriptomics/gene-expression-pc1/resource.json",
+      "atlases": [
+        "dk68",
+        "schaefer100-7net",
+        "schaefer200-7net",
+        "schaefer300-7net"
+      ],
+      "tags": [
+        "draft",
+        "gene-expression",
+        "raw-parcellated",
+        "transcriptomics"
+      ]
+    }
+  ]
 }

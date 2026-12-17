@@ -1,0 +1,2 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+gene_expression_pc1	Gene-expression PC1	PC score (arbitrary units)	abagen	abagen/genepc1/fsaverage/10k	bilateral	Published PC1 of Allen Human Brain Atlas gene expression.

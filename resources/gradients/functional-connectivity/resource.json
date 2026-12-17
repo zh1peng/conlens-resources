@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "gradients/functional-connectivity",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "Functional-connectivity gradients",
+  "description": "Margulies diffusion-embedding FC gradients 1 through 10 on atlas nodes.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "f06c3b6f362f67607df023095b94ea90092e2104571d971293d147ae9e242fca",
+    "data/dk68.node_features.csv": "3ac75d297c18691d058d7b9258c9542b5cccd7d702258d3554d5aaea1ad669dc",
+    "data/schaefer100-7net.node_features.csv": "56912afff7f9dad4d50d704201b8d1c875842537c1ab06045d78971aef4ed620",
+    "data/schaefer200-7net.node_features.csv": "0ad8254a016dc082d122854f36dc3b6366af595cb01fb8d92648a3e4ae0b5707",
+    "data/schaefer300-7net.node_features.csv": "2b23f21f6f9ee58a2afe1b53be2f5402755ae6ae685c115080f82bf27edd19c8",
+    "provenance/source_annotations.csv": "d74bf10c9c6ed0fe392fce36ec9d1fe7df7712bcef90ef7d8241e7ed11431c35",
+    "provenance/processing_audit.csv": "2b1efc4cbbed79b62596a8c07ca112cdfc2e9fc5e50cd5cf56c91a63edfdf8da",
+    "build/config.json": "8485c347144852d55bd0cbcced98208d5be26d40ddb0cecc80fe2df723a8bdb7"
+  }
+}

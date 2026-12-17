@@ -5,8 +5,7 @@ __pycache__/
 .mypy_cache/
 .venv/
 build/
-!resources/pet/receptor-abundance-react/build/
-!resources/pet/receptor-abundance-react/build/README.md
+!resources/**/build/
 dist/
 *.tmp
 .DS_Store

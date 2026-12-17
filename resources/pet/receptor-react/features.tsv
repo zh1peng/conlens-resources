@@ -1,0 +1,20 @@
+feature_id	display_name	target_class
+5-HT1a	5-HT1A receptor	receptor
+5-HT1b	5-HT1B receptor	receptor
+5-HT2a	5-HT2A receptor	receptor
+5-HT4	5-HT4 receptor	receptor
+5-HT6	5-HT6 receptor	receptor
+5-HTT	Serotonin transporter	transporter
+a4b2	Nicotinic alpha4 beta2 receptor	receptor
+CB1	Cannabinoid CB1 receptor	receptor
+D1	Dopamine D1 receptor	receptor
+D2	Dopamine D2 receptor	receptor
+DAT	Dopamine transporter	transporter
+GABAa	GABA-A receptor	receptor
+H3	Histamine H3 receptor	receptor
+KOR	Kappa-opioid receptor	receptor
+M1	Muscarinic M1 receptor	receptor
+mGluR5	Metabotropic glutamate receptor 5	receptor
+MOR	Mu-opioid receptor	receptor
+NET	Norepinephrine transporter	transporter
+VAChT	Vesicular acetylcholine transporter	transporter

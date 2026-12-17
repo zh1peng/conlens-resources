@@ -1,0 +1,7 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+raichle_cbf	Cerebral blood flow — Raichle	source scale; unit not specified by neuromaps metadata	raichle	raichle/cbf/fsLR/164k	bilateral	Published Raichle cerebral blood-flow map.
+raichle_cbv	Cerebral blood volume — Raichle	source scale; unit not specified by neuromaps metadata	raichle	raichle/cbv/fsLR/164k	bilateral	Published Raichle cerebral blood-volume map.
+raichle_cmro2	Oxygen metabolism — Raichle	source scale; unit not specified by neuromaps metadata	raichle	raichle/cmr02/fsLR/164k	bilateral	Published Raichle oxygen-metabolism map.
+raichle_cmrglc	Glucose metabolism — Raichle	source scale; unit not specified by neuromaps metadata	raichle	raichle/cmrglc/fsLR/164k	bilateral	Published Raichle glucose-metabolism map.
+satterthwaite_meancbf	Mean cerebral blood flow — Satterthwaite	source scale; unit not specified by neuromaps metadata	satterthwaite2014	satterthwaite2014/meancbf/MNI152/1mm	bilateral	Published Satterthwaite mean cerebral blood-flow map.
+castrillon_cmrglc	Glucose metabolism — Castrillon	source scale; unit not specified by neuromaps metadata	castrillon2023	castrillon2023/cmrglc/MNI152/3mm	bilateral	Published Castrillon glucose-metabolism map.

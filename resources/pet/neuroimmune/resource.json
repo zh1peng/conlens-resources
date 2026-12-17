@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "pet/neuroimmune",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "PET neuroimmune markers",
+  "description": "Source-faithful raw-parcellated TSPO PET binding map.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "1c4ef1daf5ede1d9935b7913e74374a240c3b64a111bc47fdb6c47fb5b36687c",
+    "data/dk68.node_features.csv": "577aa597dbe770984fcd0bdc909c94f6fe1bc61431f531487a54f0b0c742199c",
+    "data/schaefer100-7net.node_features.csv": "55d87837907ba08251d01ab99ccbc19713ffb74bca6908ed1a23716a99e21825",
+    "data/schaefer200-7net.node_features.csv": "efeb2f170b5898518cb93926c0d777d6ddc364195808ad436968f3afd06b94c3",
+    "data/schaefer300-7net.node_features.csv": "60e9fca0219d15a844c72bc984e30a627472ec804b713055024f5dd117de8d08",
+    "provenance/source_annotations.csv": "c423617ea9e97fe8dfee7c9a58a0625a63405a83d394d2c4da525c54dd3972cf",
+    "provenance/processing_audit.csv": "394dd7561b71c0239821d5781cd8a42bd6dfea3e68f71656af14dd053106b17e",
+    "build/config.json": "69cf059016e64f63f3d20be02f07b5cf463c26dd2e06df263ab12ed4f2223903"
+  }
+}

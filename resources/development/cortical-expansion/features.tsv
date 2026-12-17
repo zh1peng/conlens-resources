@@ -1,0 +1,7 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+hill_devexp	Developmental expansion — Hill	source scale; unit not specified by neuromaps metadata	hill2010	hill2010/devexp/fsLR/164k	right only	Published developmental cortical-expansion map.
+hill_evoexp	Evolutionary expansion — Hill	source scale; unit not specified by neuromaps metadata	hill2010	hill2010/evoexp/fsLR/164k	right only	Published evolutionary cortical-expansion map.
+xu_evoexp	Evolutionary expansion — Xu	source scale; unit not specified by neuromaps metadata	xu2020	xu2020/evoexp/fsLR/32k	bilateral	Published evolutionary cortical-expansion map.
+reardon_scaling_hcp	Areal scaling — HCP	source scale; unit not specified by neuromaps metadata	reardon2018	reardon2018/scalinghcp/civet/41k	bilateral	Published HCP cortical areal-scaling map.
+reardon_scaling_nih	Areal scaling — NIH	source scale; unit not specified by neuromaps metadata	reardon2018	reardon2018/scalingnih/civet/41k	bilateral	Published NIH cortical areal-scaling map.
+reardon_scaling_pnc	Areal scaling — PNC	source scale; unit not specified by neuromaps metadata	reardon2018	reardon2018/scalingpnc/civet/41k	bilateral	Published PNC cortical areal-scaling map.

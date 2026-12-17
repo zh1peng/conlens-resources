@@ -1,7 +1,18 @@
 {
-  "status": "draft-placeholder",
+  "$schema": "../../schemas/atlas.schema.json",
+  "schema_version": "1.0.0",
   "atlas_id": "schaefer300-7net",
+  "atlas_version": "0.1.0-draft.1",
   "title": "Schaefer 300-parcel 7-network cortical atlas",
-  "expected_n_nodes": 300,
-  "nodes_file": "nodes.tsv"
+  "n_nodes": 300,
+  "nodes_file": "nodes.tsv",
+  "node_order_sha256": "df3be3748fda3b4308ea60acc2cc060a33d25f0ff87690a9db10b22a65eab21c",
+  "default_edge_universe": {
+    "construction": "complete",
+    "directed": false,
+    "diagonal": false
+  },
+  "references": [
+    "https://doi.org/10.1093/cercor/bhx179"
+  ]
 }

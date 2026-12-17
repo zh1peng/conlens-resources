@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "microstructure/hcp-s1200",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "HCP S1200 cortical microstructure",
+  "description": "HCP S1200 cortical thickness and T1w/T2w ratio maps.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "e0f52e238f3b6b0295412121fd6b1aa229e3af9b440f69791addfd600daa7e0a",
+    "data/dk68.node_features.csv": "05b7f5264bc71f8e28b2e74b167f9c68f699f6c891a8e6713cd1f885a05bac61",
+    "data/schaefer100-7net.node_features.csv": "0e1ead7b3c66ee673e4a6075baed5cca608da3b93c2fce1726fb31daab12f473",
+    "data/schaefer200-7net.node_features.csv": "3936ea88d9bbb093e73c172ab51f875f54269e02b0dd088b077653292faa20e5",
+    "data/schaefer300-7net.node_features.csv": "12f345d9dca81c9686e18b574b4043fe36add8005083cc2c744fedcac7106f1e",
+    "provenance/source_annotations.csv": "f3483a8921d14f65212774383451777536085f80bff7b1f151f18adddcb8bad8",
+    "provenance/processing_audit.csv": "959fc3fb27fd8ab018161e46fd741199437474cd8232ceaa2006d1323d892416",
+    "build/config.json": "a05aa159fed5af70f96cfc8e7aa2636293866e4a58407423accbf1d1c64e0c4a"
+  }
+}

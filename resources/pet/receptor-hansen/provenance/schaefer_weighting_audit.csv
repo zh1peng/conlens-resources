@@ -1,0 +1,20 @@
+Transmitter,n_independent_maps,total_weight,included_datasets,negative_vertices_retained_total
+5-HT1a,2,43.0,beliveau2017:cumi101:fsaverage:164k:N=8; savli2012:way100635:MNI152:3mm:N=35,0
+5-HT1b,3,82.0,beliveau2017:az10419369:fsaverage:164k:N=36; gallezot2010:p943:MNI152:1mm:N=23; savli2012:p943:MNI152:3mm:N=23,37
+5-HT2a,2,48.0,beliveau2017:cimbi36:fsaverage:164k:N=29; savli2012:altanserin:MNI152:3mm:N=19,0
+5-HT4,1,59.0,beliveau2017:sb207145:fsaverage:164k:N=59,0
+5-HT6,1,30.0,radnakrishnan2018:gsk215083:MNI152:1mm:N=30,2062
+5-HTT,3,128.0,beliveau2017:dasb:fsaverage:164k:N=100; fazio2016:madam:MNI152:3mm:N=10; savli2012:dasb:MNI152:3mm:N=18,0
+a4b2,1,30.0,hillmer2016:flubatine:MNI152:1mm:N=30,0
+CB1,2,99.0,laurikainen2018:fmpepd2:MNI152:1mm:N=22; normandin2015:omar:MNI152:1mm:N=77,0
+D1,1,13.0,kaller2017:sch23390:MNI152:3mm:N=13,3
+D2,4,148.0,alarkurtti2015:raclopride:MNI152:3mm:N=7; jaworska2020:fallypride:MNI152:1mm:N=49; sandiego2015:flb457:MNI152:1mm:N=55; smith2017:flb457:MNI152:1mm:N=37,142
+DAT,2,180.0,dukart2018:fpcit:MNI152:3mm:N=174; sasaki2012:fepe2i:MNI152:1mm:N=6,2052
+GABAa,2,22.0,dukart2018:flumazenil:MNI152:3mm:N=6; norgaard2021:flumazenil:fsaverage:164k:N=16,0
+H3,1,8.0,gallezot2017:gsk189254:MNI152:1mm:N=8,0
+KOR,1,28.0,vijay2018:ly2795050:MNI152:2mm:N=28,0
+M1,1,24.0,naganawa2020:lsn3172176:MNI152:1mm:N=24,0
+mGluR5,3,123.0,dubois2015:abp688:MNI152:1mm:N=28; rosaneto:abp688:MNI152:1mm:N=22; smart2019:abp688:MNI152:1mm:N=73,1
+MOR,2,243.0,kantonen2020:carfentanil:MNI152:3mm:N=204; turtonen2020:carfentanil:MNI152:1mm:N=39,559
+NET,2,87.0,ding2010:mrb:MNI152:1mm:N=77; hesse2017:methylreboxetine:MNI152:3mm:N=10,4370
+VAChT,3,27.0,aghourian2017:feobv:MNI152:1mm:N=18; bedard2019:feobv:MNI152:1mm:N=5; tuominen:feobv:MNI152:2mm:N=4,0

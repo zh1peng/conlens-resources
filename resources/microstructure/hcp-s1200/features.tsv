@@ -1,0 +1,3 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+cortical_thickness	Cortical thickness	mm (source cortical-thickness metric)	hcps1200	hcps1200/thickness/fsLR/32k	bilateral	Higher values indicate thicker cortex in the source map.
+t1w_t2w_ratio	T1w/T2w ratio	T1w/T2w ratio (dimensionless)	hcps1200	hcps1200/myelinmap/fsLR/32k	bilateral	Higher values indicate a greater source T1w/T2w ratio.

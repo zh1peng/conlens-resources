@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "development/cortical-expansion",
+  "resource_version": "0.1.0-draft.2",
+  "kind": "node_features",
+  "title": "Developmental and evolutionary cortical expansion",
+  "description": "Source-specific cortical expansion and areal-scaling maps.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "4a00665d9b3920a0b0c0cf10a5960cbda9b6321ce6bfe2109a722914a2564b4e",
+    "data/dk68.node_features.csv": "76dcdaac605703b1d80c68161268dcebb27e2e4cf5f3f8d4845e39b46cd36e6a",
+    "data/schaefer100-7net.node_features.csv": "7dd4d7b93b67b0a41bea33c115a5f1f9f038f3e5e06d376d18aa51a3f9324baf",
+    "data/schaefer200-7net.node_features.csv": "52f8c6545eac7ba4d23c0b7d30854d11f4982bf16fe8e26eb9b49433fb8fff8c",
+    "data/schaefer300-7net.node_features.csv": "9feb13a5373c1bdade1549870816e15ad85bf9aecef873296b3f7ba0c6ce6bd1",
+    "provenance/source_annotations.csv": "43900e6a7a077c2d56a5bcf8d688198e85db33b581e3d5440bddec660436db7a",
+    "provenance/processing_audit.csv": "6308cf75824963691db3bd5baf311f18a198683ef7a7f726bb4b5c233390a854",
+    "build/config.json": "d3d21d6e964134f2e8338769dcb1b087b8ff9799f8d1751990b0f5dd5c62970c"
+  }
+}

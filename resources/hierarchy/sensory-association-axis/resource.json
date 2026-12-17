@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "hierarchy/sensory-association-axis",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "Sensory–association cortical axis",
+  "description": "Published sensory–association mean-rank axis on atlas nodes.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "6030fbedfd2d1908ce11052969d69ddf3b222b2b330b74d9d49b5e3f16279786",
+    "data/dk68.node_features.csv": "a41294479f37a73c66f935110eb49896bfc7879bf1b2e0ddd81810f289606ec6",
+    "data/schaefer100-7net.node_features.csv": "a9e187b2e51dacb25a725560b5d3d247ddc6e2766c5461eaa84f7e96d35e404a",
+    "data/schaefer200-7net.node_features.csv": "0f31df9c7e51f0292be8c86b199e27745cabb9c0daa2cc3aaa2b29a120c0e04c",
+    "data/schaefer300-7net.node_features.csv": "f8a87dfc5ab784fd901b830248634713bac2dd67a6f37bac08c72683fefcece4",
+    "provenance/source_annotations.csv": "8ca3317741b9e7f98bbb9c4eb71db27ab9e0438c74cce4b888a014ff9da9c0ac",
+    "provenance/processing_audit.csv": "bbe05493516db1a671237f8da5b5720dcca8c8a1250596ce5574ce88fb604b93",
+    "build/config.json": "d39c036883a9b9b82e0ed81e0fdc287600f8fb559670bd3e1b4250922681e1b6"
+  }
+}

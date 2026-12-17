@@ -1,0 +1,11 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+fcgradient01	FC gradient 1	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient01/fsLR/32k	bilateral	Published functional-connectivity gradient component 1.
+fcgradient02	FC gradient 2	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient02/fsLR/32k	bilateral	Published functional-connectivity gradient component 2.
+fcgradient03	FC gradient 3	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient03/fsLR/32k	bilateral	Published functional-connectivity gradient component 3.
+fcgradient04	FC gradient 4	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient04/fsLR/32k	bilateral	Published functional-connectivity gradient component 4.
+fcgradient05	FC gradient 5	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient05/fsLR/32k	bilateral	Published functional-connectivity gradient component 5.
+fcgradient06	FC gradient 6	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient06/fsLR/32k	bilateral	Published functional-connectivity gradient component 6.
+fcgradient07	FC gradient 7	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient07/fsLR/32k	bilateral	Published functional-connectivity gradient component 7.
+fcgradient08	FC gradient 8	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient08/fsLR/32k	bilateral	Published functional-connectivity gradient component 8.
+fcgradient09	FC gradient 9	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient09/fsLR/32k	bilateral	Published functional-connectivity gradient component 9.
+fcgradient10	FC gradient 10	diffusion-embedding coordinate (arbitrary units)	margulies2016	margulies2016/fcgradient10/fsLR/32k	bilateral	Published functional-connectivity gradient component 10.

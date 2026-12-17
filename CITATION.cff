@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use conlens-resources, please cite this resource collection."
 title: "conlens-resources"
 type: dataset
-version: 0.1.0
-license: MIT
+version: 0.5.1
 authors:
   - name: "conlens contributors"
 repository-code: "https://github.com/zh1peng/conlens-resources"

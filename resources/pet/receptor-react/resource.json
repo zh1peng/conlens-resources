@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "pet/receptor-react",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "PET receptor/transporter abundance, REACT-inspired processing",
+  "description": "Sample-size-weighted cortical PET receptor and transporter abundance maps after per-map clipping and min-max scaling.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream dataset-specific redistribution terms require review; see provenance/README.md",
+  "citations": "See provenance/README.md",
+  "checksums": {
+    "features.tsv": "ef08ff69ee3013f5c93e8f07108128605ce0c193207f4120abc9a433aefafac9",
+    "data/dk68.node_features.csv": "51bc8cdb05e9f51cca672dc9c7d940c4f698ef52f016867f0b1b2b67f8be14cc",
+    "data/schaefer100-7net.node_features.csv": "d49ef0b1da274ff74ea94c07ce7c9d8f2426a1a97308db28e979f376359701ca",
+    "data/schaefer200-7net.node_features.csv": "958569c1eb1dc0e1ec3dd28950899c93620d464249ceab3f8bd3071fb09b0e00",
+    "data/schaefer300-7net.node_features.csv": "8b7fe57f27b8a473b8540f6b8f869038863f75cec6a317fea79bd199d15ef9d8",
+    "provenance/input_annotations.csv": "5548a45a99946b0479a8cadcf9a78700816f4a1795c911befe477eed7f9b55a8",
+    "provenance/selection_audit.csv": "37625c99de9afdecb9a98f2d09fa0333b673b69d4437f8c04a6ac6cfd21fbe3a",
+    "provenance/weighting_audit.csv": "2fb06d58755a396c02751488efc8bc77e3193f0ccc6c6929b95932021430ed23",
+    "provenance/dk68_processing_audit.csv": "87457b0e6d90819eea171c9858806575aa001d76a176160fe97297c724a0205f",
+    "provenance/schaefer_processing_audit.csv": "0838f37ee1c40149551540118b968cb19f43bfc233097aabb649f64fd8b2b589",
+    "provenance/schaefer_atlas_alignment_audit.csv": "003c7124c278fabb5b42daa116541e17fa142896b1655ac1d8169fe08599dbaa",
+    "build/package_resource.py": "89401f923e19e2cbc98f8f8250ab4c4a357215e972a6a202b3f2749f75b67ac7"
+  }
+}

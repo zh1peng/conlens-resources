@@ -1,0 +1,2 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+tspo_pbr28	TSPO [11C]PBR28 binding	SUVR (dimensionless)	lois2018	lois2018/pbr28/MNI152/2mm	bilateral	Higher values indicate greater source-map TSPO tracer uptake.

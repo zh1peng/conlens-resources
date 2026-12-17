@@ -1,0 +1,8 @@
+feature_id	display_name	unit	source	annotation_tuple	source_hemisphere_coverage	interpretation
+meg_delta	MEG delta power (2–4 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/megdelta/fsLR/4k	bilateral	Published HCP delta-band power distribution.
+meg_theta	MEG theta power (5–7 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/megtheta/fsLR/4k	bilateral	Published HCP theta-band power distribution.
+meg_alpha	MEG alpha power (8–12 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/megalpha/fsLR/4k	bilateral	Published HCP alpha-band power distribution.
+meg_beta	MEG beta power (15–29 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/megbeta/fsLR/4k	bilateral	Published HCP beta-band power distribution.
+meg_gamma1	MEG low-gamma power (30–59 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/meggamma1/fsLR/4k	bilateral	Published HCP low-gamma power distribution.
+meg_gamma2	MEG high-gamma power (60–90 Hz)	source power scale; unit not specified by neuromaps metadata	hcps1200	hcps1200/meggamma2/fsLR/4k	bilateral	Published HCP high-gamma power distribution.
+meg_timescale	MEG intrinsic timescale	source timescale; unit not specified by neuromaps metadata	hcps1200	hcps1200/megtimescale/fsLR/4k	bilateral	Published HCP MEG intrinsic-timescale map.

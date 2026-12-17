@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "physiology/cerebral-metabolism",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "Cerebral perfusion and metabolism",
+  "description": "Source-specific CBF, CBV, oxygen-metabolism, and glucose-metabolism maps.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "75b092ea27c3f19ad12e43db7f77304e5362176a24090c14814a0c7afed08008",
+    "data/dk68.node_features.csv": "f4ed0a49d34379fbff8cc3c0a9c2b8f89d182cb19c3f5dfd9f464ba5e9df27a5",
+    "data/schaefer100-7net.node_features.csv": "48f2cf14343b36be67f55fadaa1e73304ec460aeaa292d10738b10fdf43d3e21",
+    "data/schaefer200-7net.node_features.csv": "7528b2fbfe900c404d13509eb33664a032f01dad49e53549a66ff42d956eef50",
+    "data/schaefer300-7net.node_features.csv": "c27be1f2bc6d640e0cf2e478d78dc5f28fdcb392942525ea206d5da8e435c75e",
+    "provenance/source_annotations.csv": "4f78d165153fc9321eff268762b807a7bc46f5e0971e90c1292f1798f379a096",
+    "provenance/processing_audit.csv": "60a6b6c217245a3c6e01e7212d430be272948ad31492e33b18e5eda7b0f0990e",
+    "build/config.json": "30575cef974ebae42ebcee39c41b229d99bc24e65ef4a66f0a58d44d0173981d"
+  }
+}

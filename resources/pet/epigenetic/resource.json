@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/resource.schema.json",
+  "schema_version": "1.0.0",
+  "resource_id": "pet/epigenetic",
+  "resource_version": "0.1.0-draft.1",
+  "kind": "node_features",
+  "title": "PET epigenetic markers",
+  "description": "Source-faithful raw-parcellated class-I HDAC PET binding map.",
+  "features_file": "features.tsv",
+  "atlases": {
+    "dk68": "data/dk68.node_features.csv",
+    "schaefer100-7net": "data/schaefer100-7net.node_features.csv",
+    "schaefer200-7net": "data/schaefer200-7net.node_features.csv",
+    "schaefer300-7net": "data/schaefer300-7net.node_features.csv"
+  },
+  "license": "Draft: upstream redistribution terms require review; see provenance/README.md",
+  "citations": "See README.md and provenance/source_annotations.csv",
+  "checksums": {
+    "features.tsv": "6cad41e890d1d0eb762eadd36ed0ee1cd978a08481d0beb6d5408960d47676ff",
+    "data/dk68.node_features.csv": "c611542c9dd7c24b8c459cebbdaef267c68bdab829d3bf224aa9ea97e0e116f9",
+    "data/schaefer100-7net.node_features.csv": "9dc373014e36fadee88dd749ae1b5255dd40bceabd1fa6af937929c251c9e54e",
+    "data/schaefer200-7net.node_features.csv": "d0952565d065cc16482ee80e8a615a80de5df404aad2ebe2005f99c7503193ad",
+    "data/schaefer300-7net.node_features.csv": "3325d2e4e6985d6b230c703450f9595bf9935c9427132f379732f75f022fbda9",
+    "provenance/source_annotations.csv": "9e289ce67a1d4273a2a1095881a28d40c190d7832dedcf97a3cd8a04e0d16196",
+    "provenance/processing_audit.csv": "bee9214524c4139cd03124c94eecf7480a0cb06f9d62c813a67762aa7374ace2",
+    "build/config.json": "09493d6d894fa7023c84b4d3c950cfd0ebb80986a8aea3e1ff9b6728bb6e2776"
+  }
+}
