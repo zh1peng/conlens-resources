@@ -5,6 +5,10 @@
 and connectome annotations while ConLens remains responsible for transformation,
 edge-set construction, enrichment, and inference.
 
+Open the [ConLens Edge Set Explorer](https://zh1peng.github.io/conlens/guide/edge-set-explorer)
+to preview the [12 resource collections](resources/README.md) and see how the
+choice of atlas, selection rule, and threshold changes which edges are selected.
+
 This repository is under active development. It currently contains two processed PET
 receptor/transporter variants and ten source-faithful, raw-parcellated node-feature
 families. Redistribution review is still required before public release.

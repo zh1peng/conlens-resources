@@ -16,6 +16,11 @@ canonical resource data.
 
 All current resources provide DK68 and Schaefer 100/200/300 tables.
 
+Explore these maps in the [ConLens Edge Set Explorer](https://zh1peng.github.io/conlens/guide/edge-set-explorer).
+For example, choose `pet/receptor-react` and compare edges connecting high-D1
+regions with edges whose endpoints have similar D1 values. Switch to profile
+similarity to compare the full set of 19 receptor and transporter annotations.
+
 | Resource ID | Features | Processing |
 |---|---:|---|
 | `pet/receptor-react` | 19 | Clipping, per-map min-max scaling, weighted target aggregation |
